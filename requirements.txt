@@ -1,0 +1,9 @@
+fastapi==0.115.9
+uvicorn[standard]==0.32.1
+SQLAlchemy==2.0.36
+python-multipart==0.0.17
+pypdf==5.1.0
+PyMySQL==1.1.1
+chromadb==1.0.10
+joblib==1.4.2
+scikit-learn==1.6.1
